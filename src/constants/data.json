@@ -1,0 +1,134 @@
+{
+    "player": {
+        "baseStats": {
+            "hp": 24,
+            "mp": 12,
+            "atk": 6,
+            "matk": 6,
+            "def": 0
+        },
+        "pxThresholds": [
+            0,
+            40,
+            90,
+            150,
+            220,
+            300,
+            390,
+            490,
+            600,
+            720
+        ]
+    },
+    "enemies": {
+        "1": [
+            {
+                "name": "ゴブリン",
+                "hp": 8,
+                "atk": 5,
+                "def": 0,
+                "mdef": 0,
+                "xp": 10,
+                "spriteKey": "GOBLIN"
+            },
+            {
+                "name": "オーク兵",
+                "hp": 14,
+                "atk": 5,
+                "def": 3,
+                "mdef": 0,
+                "xp": 14,
+                "spriteKey": "ORC_SOLDIER"
+            }
+        ],
+        "4": [
+            {
+                "name": "ゴブリン",
+                "hp": 20,
+                "atk": 8,
+                "def": 3,
+                "mdef": 3,
+                "xp": 10,
+                "spriteKey": "GOBLIN"
+            },
+            {
+                "name": "オーク兵",
+                "hp": 30,
+                "atk": 8,
+                "def": 8,
+                "mdef": 3,
+                "xp": 14,
+                "spriteKey": "ORC_SOLDIER"
+            }
+        ],
+        "6": [
+            {
+                "name": "ゴブリン",
+                "hp": 20,
+                "atk": 8,
+                "def": 3,
+                "mdef": 3,
+                "xp": 10,
+                "spriteKey": "GOBLIN"
+            },
+            {
+                "name": "オーク兵",
+                "hp": 30,
+                "atk": 8,
+                "def": 8,
+                "mdef": 3,
+                "xp": 14,
+                "spriteKey": "ORC_SOLDIER"
+            },
+            {
+                "name": "スケルトンナイト",
+                "hp": 26,
+                "atk": 8,
+                "def": 3,
+                "mdef": 8,
+                "xp": 14,
+                "spriteKey": "SKELETON_KNIGHT"
+            }
+        ],
+        "8": [
+            {
+                "name": "ゴブリン",
+                "hp": 28,
+                "atk": 11,
+                "def": 5,
+                "mdef": 5,
+                "xp": 10,
+                "spriteKey": "GOBLIN"
+            },
+            {
+                "name": "オーク兵",
+                "hp": 42,
+                "atk": 11,
+                "def": 12,
+                "mdef": 5,
+                "xp": 14,
+                "spriteKey": "ORC_SOLDIER"
+            },
+            {
+                "name": "スケルトンナイト",
+                "hp": 36,
+                "atk": 11,
+                "def": 5,
+                "mdef": 12,
+                "xp": 14,
+                "spriteKey": "SKELETON_KNIGHT"
+            }
+        ],
+        "10": [
+            {
+                "name": "魔王",
+                "hp": 160,
+                "atk": 14,
+                "def": 12,
+                "mdef": 12,
+                "xp": 120,
+                "spriteKey": "DEMON_LORD"
+            }
+        ]
+    }
+}
